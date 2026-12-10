@@ -1,0 +1,264 @@
+Formato ID ITEM|SERIAL|   OPCION|SOCKET OPCION
+								 S1-S2-S3-S4-S5
+		1C005A|12345678|00000000|00-00-00-00-00
+
+TIPO	OPCION							     	ID HEX
+Fire	Increase Damage/SkillPower (*lvl)+ 20 -	01
+Fire	Increase Damage/SkillPower (*lvl)+ 22 -	33
+Fire	Increase Damage/SkillPower (*lvl)+ 23 -	65
+Fire	Increase Damage/SkillPower (*lvl)+ 24 -	97
+Fire	Increase Damage/SkillPower (*lvl)+ 25 -	C9
+
+
+Fire	Increase Attack Speed + 7  - 02
+Fire	Increase Attack Speed + 8  - 34
+Fire	Increase Attack Speed + 9  - 66
+Fire	Increase Attack Speed + 10 - 98
+Fire	Increase Attack Speed + 11 - CA
+
+Fire	Increase Maximum Damage/Skill Power + 30 - 03
+Fire	Increase Maximum Damage/Skill Power + 32 - 35
+Fire	Increase Maximum Damage/Skill Power + 35 - 67
+Fire	Increase Maximum Damage/Skill Power + 40 - 99
+Fire	Increase Maximum Damage/Skill Power + 50 - CB
+
+Fire	Increase Minimum Damage/Skill Power + 20 - 04
+Fire	Increase Minimum Damage/Skill Power + 22 - 36
+Fire	Increase Minimum Damage/Skill Power + 25 - 68
+Fire	Increase Minimum Damage/Skill Power + 30 - 9A
+Fire	Increase Minimum Damage/Skill Power + 35 - CC
+
+Fire	Increase Damage/Skill Power + 20 - 05
+Fire	Increase Damage/Skill Power + 22 - 37
+Fire	Increase Damage/Skill Power + 25 - 69
+Fire	Increase Damage/Skill Power + 30 - 9B
+Fire	Increase Damage/Skill Power + 35 - CD
+
+Fire	Decrease AG Use + 40 - 06
+Fire	Decrease AG Use + 41 - 38
+Fire	Decrease AG Use + 42 - 6A
+Fire	Decrease AG Use + 43 - 9C
+Fire	Decrease AG Use + 44 - CE
+
+
+Water	Increase Defense Success Rate + 10 - 0B
+Water	Increase Defense Success Rate + 11 - 3D
+Water	Increase Defense Success Rate + 12 - 6F
+Water	Increase Defense Success Rate + 13 - A1
+Water	Increase Defense Success Rate + 14 - D3
+
+Water	Increase Defense + 30 - 0C
+Water	Increase Defense + 33 - 3E
+Water	Increase Defense + 36 - 70
+Water	Increase Defense + 39 - A2
+Water	Increase Defense + 42 - D4
+
+Water	Increase Defense Shield + 7  - 0D
+Water	Increase Defense Shield + 10 - 3F
+Water	Increase Defense Shield + 15 - 71
+Water	Increase Defense Shield + 20 - A3
+Water	Increase Defense Shield + 30 - D5
+
+Water	Damage Reduction + 4 - 0E
+Water	Damage Reduction + 5 - 40
+Water	Damage Reduction + 6 - 72
+Water	Damage Reduction + 7 - A4
+Water	Damage Reduction + 8 - D6
+
+Water	Damage Reflections + 5 - 0F
+Water	Damage Reflections + 6 - 41
+Water	Damage Reflections + 7 - 73
+Water	Damage Reflections + 8 - A5
+Water	Damage Reflections + 9 - D7
+
+Ice	Increases + Rate of Life After Hunting +  8 - 11
+Ice	Increases + Rate of Life After Hunting +  9 - 43
+Ice	Increases + Rate of Life After Hunting + 10 - 75
+Ice	Increases + Rate of Life After Hunting + 11 - A7
+Ice	Increases + Rate of Life After Hunting + 12 - D9
+
+Ice	Increases + Rate of Mana After Hunting +  8 - 12
+Ice	Increases + Rate of Mana After Hunting +  9 - 44
+Ice	Increases + Rate of Mana After Hunting + 10 - 76
+Ice	Increases + Rate of Mana After Hunting + 11 - A8
+Ice	Increases + Rate of Mana After Hunting + 12 - DA
+
+Ice	Increase Skill Attack Power + 37 - 13
+Ice	Increase Skill Attack Power + 40 - 45
+Ice	Increase Skill Attack Power + 45 - 77
+Ice	Increase Skill Attack Power + 50 - A9
+Ice	Increase Skill Attack Power + 60 - DB
+
+Ice	Increase Attack Success Rate + 25 - 14
+Ice	Increase Attack Success Rate + 27 - 46
+Ice	Increase Attack Success Rate + 30 - 78
+Ice	Increase Attack Success Rate + 35 - AA
+Ice	Increase Attack Success Rate + 40 - DC
+
+Ice	Item Duarability Reinforcement + 30 - 15
+Ice	Item Duarability Reinforcement + 32 - 47
+Ice	Item Duarability Reinforcement + 34 - 79
+Ice	Item Duarability Reinforcement + 36 - AB
+Ice	Item Duarability Reinforcement + 38 - DD
+
+Wind	Increase Life AutoRecovery + 8  - 16
+Wind	Increase Life AutoRecovery + 10 - 48
+Wind	Increase Life AutoRecovery + 13 - 7A
+Wind	Increase Life AutoRecovery + 16 - AC
+Wind	Increase Life AutoRecovery + 20 - DE
+
+
+Wind	Increase Maximum Life + 4 -	17
+Wind	Increase Maximum Life + 6 -	49
+Wind	Increase Maximum Life + 7 -	7B
+Wind	Increase Maximum Life + 7 -	AD
+Wind	Increase Maximum Life + 8 -	DF
+
+
+Wind	Increase Maximum Mana + 4 - 18
+Wind	Increase Maximum Mana + 6 - 4A
+Wind	Increase Maximum Mana + 7 - 7C
+Wind	Increase Maximum Mana + 7 - AE
+Wind	Increase Maximum Mana + 8 - E0
+
+Wind	Increase Mana AutoRecovery + 7  - 19
+Wind	Increase Mana AutoRecovery + 10 - 4B
+Wind	Increase Mana AutoRecovery + 21 - 7D
+Wind	Increase Mana AutoRecovery + 28 - AF
+Wind	Increase Mana AutoRecovery + 35 - E1
+
+Wind	Increase Maximum AG + 25 - 1A
+Wind	Increase Maximum AG + 30 - 4C
+Wind	Increase Maximum AG + 35 - 7E
+Wind	Increase Maximum AG + 40 - B0
+Wind	Increase Maximum AG + 50 - E2
+
+Wind	Increase AG Amount + 3 - 1B
+Wind	Increase AG Amount + 5 - 4D
+Wind	Increase AG Amount + 7 - 7F
+Wind	Increase AG Amount + 10 - B1
+Wind	Increase AG Amount + 15 - E3
+
+Lightning	Increase Excellent Damage + 15 - 1E
+Lightning	Increase Excellent Damage + 20 - 50
+Lightning	Increase Excellent Damage + 25 - 82
+Lightning	Increase Excellent Damage + 30 - B4
+Lightning	Increase Excellent Damage + 40 - E6
+
+Lightning	Increase Excellent Damage Success Rate + 10 - 1F
+Lightning	Increase Excellent Damage Success Rate + 11 - 51
+Lightning	Increase Excellent Damage Success Rate + 12 - 83
+Lightning	Increase Excellent Damage Success Rate + 13 - B5
+Lightning	Increase Excellent Damage Success Rate + 14 - E7
+
+Lightning	Increase Critical Damage + 30 - 20
+Lightning	Increase Critical Damage + 32 - 52
+Lightning	Increase Critical Damage + 35 - 84
+Lightning	Increase Critical Damage + 40 - B6
+Lightning	Increase Critical Damage + 50 - E8
+
+Lightning	Increase Critical Damage Success Rate + 8  - 21
+Lightning	Increase Critical Damage Success Rate + 9  - 53
+Lightning	Increase Critical Damage Success Rate + 10 - 85
+Lightning	Increase Critical Damage Success Rate + 11 - B7
+Lightning	Increase Critical Damage Success Rate + 12 - E9
+
+Ground	Increase Stamina + 30 - 25
+Ground	Increase Stamina + 32 - 57
+Ground	Increase Stamina + 34 - 89
+Ground	Increase Stamina + 36 - BB
+Ground	Increase Stamina + 38 - ED
+
+SOCKET EMPTY - FE
+
+	
+
+
+ITEMS EXCLUSIVO QUE SE LE AGREGAN SEEDS 
+
+ID    | SERIAL    | OPCION/TIPO | OPC SOCKETS
+
+1A005A|  00000000 | 00-00-00-00 | 00-00-00-00-00 FLAME SWORD
+1B005A|  00000000 | 00-00-00-00 | 00-00-00-00-00 BREAKER SWORD
+1C005A|  00000000 | 00-00-00-00 | 00-00-00-00-00 IMPERIAL SWORD
+
+100050|  00000000 | 00-00-20-00 | 00-00-00-00-00 FROST MACE
+
+11005A|  00000000 | 00-00-20-00 | 00-00-00-00-00 ABSOLUTE SCEPTER
+
+170050|  00000000 | 00-00-40-00 | 00-00-00-00-00 DARK STINGER BOW
+
+1E005B|  00000000 | 00-00-50-00 | 00-00-00-00-00 DEADLY STAFF
+1F00B6|  00000000 | 00-00-50-00 | 00-00-00-00-00 IMPERIAL STAFF
+
+110033|  00000000 | 00-00-60-00 | 00-00-00-00-00 CRIMSON GLORY SHIELD
+120033|  00000000 | 00-00-60-00 | 00-00-00-00-00 SALAMANDER SHIELD
+130033|  00000000 | 00-00-60-00 | 00-00-00-00-00 FROST SHIELD
+140033|  00000000 | 00-00-60-00 | 00-00-00-00-00 GUARDIAN SHIELD
+
+2D0056|  00000000 | 00-00-70-00 | 00-00-00-00-00 TITAN HELM
+2D0056|  00000000 | 00-00-80-00 | 00-00-00-00-00 TITAN ARMOR
+2D0056|  00000000 | 00-00-90-00 | 00-00-00-00-00 TITAN PANTS
+2D0056|  00000000 | 00-00-A0-00 | 00-00-00-00-00 TITAN GLOVES
+2D0056|  00000000 | 00-00-B0-00 | 00-00-00-00-00 TITAN BOOTS
+
+2E0056|  00000000 | 00-00-70-00 | 00-00-00-00-00 BRAVE HELM
+2E0056|  00000000 | 00-00-80-00 | 00-00-00-00-00 BRAVE ARMOR
+2E0056|  00000000 | 00-00-90-00 | 00-00-00-00-00 BRAVE PANTS
+2E0056|  00000000 | 00-00-A0-00 | 00-00-00-00-00 BRAVE GLOVES
+2E0056|  00000000 | 00-00-B0-00 | 00-00-00-00-00 BRAVE BOOTS
+
+
+310056|  00000000 | 00-00-70-00 | 00-00-00-00-00 SERAPHIM HELM
+310056|  00000000 | 00-00-80-00 | 00-00-00-00-00 SERAPHIM ARMOR
+310056|  00000000 | 00-00-90-00 | 00-00-00-00-00 SERAPHIM PANTS
+310056|  00000000 | 00-00-A0-00 | 00-00-00-00-00 SERAPHIM GLOVE
+310056|  00000000 | 00-00-B0-00 | 00-00-00-00-00 SERAPHIM BOOTS
+
+
+320056|  00000000 | 00-00-70-00 | 00-00-00-00-00 DIVINE HELM
+320056|  00000000 | 00-00-80-00 | 00-00-00-00-00 DIVINE ARMOR
+320056|  00000000 | 00-00-90-00 | 00-00-00-00-00 DIVINE PANTS
+320056|  00000000 | 00-00-A0-00 | 00-00-00-00-00 DIVINE GLOVE
+320056|  00000000 | 00-00-B0-00 | 00-00-00-00-00 DIVINE BOOTS
+
+330056|  00000000 | 00-00-70-00 | 00-00-00-00-00 KINGS HELM
+330056|  00000000 | 00-00-80-00 | 00-00-00-00-00 KINGS ARMOR
+330056|  00000000 | 00-00-90-00 | 00-00-00-00-00 KINGS PANTS
+330056|  00000000 | 00-00-A0-00 | 00-00-00-00-00 KINGS GLOVE
+330056|  00000000 | 00-00-B0-00 | 00-00-00-00-00 KINGS BOOTS
+
+340056|  00000000 | 00-00-70-00 | 00-00-00-00-00 HADES HELM
+340056|  00000000 | 00-00-80-00 | 00-00-00-00-00 HADES ARMOR
+340056|  00000000 | 00-00-90-00 | 00-00-00-00-00 HADES PANTS
+340056|  00000000 | 00-00-A0-00 | 00-00-00-00-00 HADES GLOVE
+340056|  00000000 | 00-00-B0-00 | 00-00-00-00-00 HADES BOOTS
+
+300056|  00000000 | 00-00-80-00 | 00-00-00-00-00 DESTROYER ARMOR
+300056|  00000000 | 00-00-90-00 | 00-00-00-00-00 DESTROYER PANTS
+300056|  00000000 | 00-00-A0-00 | 00-00-00-00-00 DESTROYER GLOVE
+300056|  00000000 | 00-00-B0-00 | 00-00-00-00-00 DESTROYER BOOTS
+
+
+2F0056|  00000000 | 00-00-80-00 | 00-00-00-00-00 PHANTOM ARMOR
+2F0056|  00000000 | 00-00-90-00 | 00-00-00-00-00 PHANTOM PANTS
+2F0056|  00000000 | 00-00-A0-00 | 00-00-00-00-00 PHANTOM GLOVE
+2F0056|  00000000 | 00-00-B0-00 | 00-00-00-00-00 PHANTOM BOOTS
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

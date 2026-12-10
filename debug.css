@@ -1,0 +1,9 @@
+* {outline: 1px dotted yellow;}
+** {outline: 1px dotted darkred;}
+*** {outline: 1px dotted orange;}
+**** {outline: 1px dotted blue;}
+
+***** {outline: 1px solid red;}
+****** {outline: 1px solid darkred;}
+******* {outline: 1px solid orange;}
+******** {outline: 1px solid blue;}

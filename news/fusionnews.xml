@@ -1,0 +1,24 @@
+<?xml version="1.0"?>
+<rss version="2.0">
+<channel>
+             <title>FusionPHP</title>
+             <link>http://fusionphp.net/</link>
+             <description>News management script and more</description>
+             <pubDate>04-20-2003 13:49</pubDate>
+             <lastBuildDate>04-20-2003 13:49</lastBuildDate>
+             <timestamp>1050839364</timestamp>
+             <generator>Fusion News 3.6.1</generator>
+             <image>
+                       <title>FusionPHP</title>
+                       <url>http://www.fusionphp.net/img/header-left.jpg</url>
+                       <link>http://fusionphp.net/</link>
+             </image>
+             <item>
+                       <title>Welcome to Fusion News 3.6.1</title>
+                       <link>http://www.truevisionary.be#fus_1</link>
+                       <date>04-19-2003 16:37</date>
+                       <datestamp>1050763073</datestamp>
+                       <id>1</id>
+             </item>
+</channel>
+</rss>

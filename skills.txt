@@ -1,0 +1,17 @@
+skills
+
+260000 - Decay (SM)
+280000 - Nova (SM)
+2d0000 - Mana Glaive (SM)
+e80000 - Swash Of Destruction (BK)
+e90000 - Horse Power (SM)
+2e0000 - Starfall (Elf)
+330000 - Ice Arrow (Elf)
+340000 - Penetration (Elf)
+4d0000 - Non-Shade Arrow (Elf)
+ea0000 - Reduce Dmg Shield (Elf)
+eb0000 - Five Shots (Elf)
+ed0000 - Gigantic Storm (MG)
+4a0000 - Fire Blast (DL)
+4e0000 - Fire Tornado (DL)
+

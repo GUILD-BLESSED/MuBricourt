@@ -1,0 +1,270 @@
+<!--#set var="colortexto" value="#8f7a60" -->
+<!--#echo var="colortexto" -->
+body{
+		background-color: #000;
+		font-family: 'Secret Service Typewriter';
+	font-size:16px;
+	color:#8f7a60;
+	text-decoration: none;
+	}
+  	.table_head{
+  		background-image:url(../img/head.png); 
+  		background-position: top center; 
+  		width: 940px;
+  		height: 300px;
+  	}
+
+  	.cabezera {
+	width:fit-content;
+	height:30px;
+	margin-top: 167px;
+	margin-left: 151px;
+	background-repeat: no-repeat;
+	background-color: transparent;
+	z-index:2;
+	}
+
+	.cabezera li {
+	float:left;
+	list-style: none;
+	}
+
+
+	.cabezera ul li a {
+	display:block;
+	font-family: 'Secret Service Typewriter';
+	font-size:15px;
+	color:#8f7a60;
+	text-shadow: 0px 0px 5px rgba(255,255,0,0.2);
+	padding:3px 30px;
+	border-right:1px solid #1e1a18;
+	border-left:1px solid #302a26;
+	text-decoration: none;
+	transition: .5s;
+
+	}
+
+	.cabezera li a:hover {
+	color:#d4a262;
+	background-color:rgba(255,100,0,0.2);
+	text-decoration: none;
+	box-shadow: 0px 0px 5px 5px #8f7a60;
+	transition: .5s;
+	}
+
+  	.table_body{
+  		background-image:url(../img/bo0y.png); 
+  		background-position: top center; 
+  		width: 940px;
+  		height: 100%;
+  	}
+
+  	.table_footer{
+  		background-image:url(../img/pie.png); 
+  		background-position: top center; 
+  		width: 940px;
+  		height: 100px;
+  		background-size: 1650px 150px; 
+  		background-repeat: no-repeat; 
+  	}
+
+
+  	.input_login {
+	width: 100px;
+	background: linear-gradient(transparent, rgba(0,0,0,0.9), transparent);
+	border-radius: 5px 0px 0px 5px;
+	border-color: rgba(255,100,0,0.2);
+	font-family: 'Secret Service Typewriter';
+	font-size:12px;
+	color:#8f7a60;
+	text-shadow: 0px 0px 5px rgba(255,255,0,0.0);
+	box-shadow: 0px 0px 5px rgba(255,255,0,0.0);
+	transition: .5s;
+	}  
+
+.input_login:hover {
+	width: 100px;
+	background: linear-gradient(transparent, rgba(255,100,0,0.2), transparent);
+	border-radius: 5px 0px 0px 5px;
+	border-color: rgba(255,100,0,0.2);
+	color:#000;
+	text-shadow: 0px 0px 5px rgba(255,255,0,1);
+	/*box-shadow: 0px 0px 5px rgba(255,255,0,1);*/
+	transition: .5s;
+	} 
+
+	.menu_izq_1 {
+
+	list-style-type: none;
+	position: relative;
+	height: fit-content;
+	width: 185px;
+	margin-top: 0px;
+	margin-left: 0px;
+	background-image:url(../img/box.png);
+	background-size: 100% 100%;
+	background-repeat: no-repeat;
+	
+
+	text-align: center;
+
+	font-family: 'Secret Service Typewriter';
+	font-size:16px;
+	color:#8f7a60;
+	text-decoration: none;
+	}
+
+	.menu_izq_1 ul li {
+	list-style-type: none;
+	}
+
+	.menu_izq_1 ul li a {
+	list-style-type: none;
+	text-align: left;
+	margin-left: -30px;
+	width: 100px;
+	display:block;
+	color:#8f7a60;
+	text-decoration: none;
+	text-shadow: 0px 0px 2px rgba(255,100,0,0.5);
+	padding:3px 30px;
+	transition: .5s;
+	}
+
+	.menu_izq_1 ul li a:hover {
+
+	list-style-type: none;
+	text-align: center;
+	background-color: rgba(255,100,0,0.2);
+	color:#000;
+	text-decoration: none;
+	text-shadow: 0px 0px 2px rgba(255,255,0,1);
+	box-shadow: 0px 0px 5px 5px #8f7a60;
+	}
+
+
+
+  	/*.table_menu_izq{
+  		background-image:url(img/box.png); 
+  		background-repeat: no-repeat;
+  		background-position: top center; 
+  		width: 148px;
+  		height: 359px;
+  	}
+*/
+  	.table_status_izq_1{
+  		background-image:url(../img/box.png); 
+  		background-repeat: no-repeat;
+  		background-position: top center; 
+  		width: 220px;
+  		height: 100px;
+  		background-size: 220px;
+  	}
+
+  	.table_status_izq_2{
+  		background-image:url(../img/box_center.png);
+  		background-position: top center; 
+  		width: 220px;
+  		height: 100%;
+  		background-repeat-x: no-repeat; 
+  		background-size: 220px;
+  		text-align: center;
+  	}
+
+  	.table_status_izq_3{
+  		background-image:url(../img/box_down.png); 
+  		background-repeat: no-repeat;
+  		background-position: top center; 
+  		width: 220px;
+  		height: 100px;
+  		background-size: 220px;
+  	}
+  	.span_box{
+    text-shadow: 0px 0px 5px rgb(255 100 0);
+    border-color: rgba(255,100,0,1);
+    border: groove;
+    border-style: double;
+    box-shadow: 0px 0px 5px rgb(255 100 0 / 50%);
+    border-width: thin;
+  	}
+
+  	.Copyright {
+	font-family: "Copperplate Gothic", bold;
+	text-shadow: 0px 0px 2px red;
+	transition: .5s;
+}
+
+.Copyright:hover {
+	text-align: center;
+	color: #000;
+	text-shadow: 0px 0px 2px gold;
+}
+
+.admin {
+	text-shadow: 0px 0px 2px gold;
+	font-family: "Copperplate Gothic", bold;
+	transition: .5s;
+}
+.admin:hover {
+	color: #fff;
+	font-size: 24px;
+	text-shadow: 0px 0px 4px gold;
+}
+
+.table_rank{ 
+margin: auto;
+border-color:#8f7a60;
+width: 50%;
+box-shadow: 0px 0px 5px #8f7a60;
+font-size: 12px;
+}
+
+.table_rank td{ 
+border-style:groove;
+border-color:#8f7a60;
+border:double;
+box-shadow: 0px 0px 10px 2px #8f7a60;
+}
+
+.table_content_1{
+	width: 95%;
+	height: 47px;
+	background: -webkit-linear-gradient(left,black,transparent);
+	background: -moz-linear-gradient(left,black,transparent);
+	background:  linear-gradient(90deg, black, transparent); 
+	border-style: groove;
+	border-color:#8f7a60;
+	border:double;
+	box-shadow: 0px 0px 5px #8f7a60;
+}
+.table_content_2{
+	width:95%; 
+	height:fit-content;
+	background: -webkit-linear-gradient(top,black,transparent);
+	background: -moz-linear-gradient(top,black,transparent);
+	background:  linear-gradient(top, black, transparent); 
+	border-style: groove;
+	border-color:#8f7a60;
+	border:double;
+	box-shadow: 0px 0px 5px #8f7a60;
+}
+
+.news_img{
+	background-image: url(../img/newui_chat_back.jpg);
+	background-repeat: no-repeat; 
+	background-position-x: -0px;
+	background-position-y: -3px;
+	padding: 3px 13px;
+}
+.news_img:hover{
+	background-image: url(../img/newui_chat_back.jpg);
+	background-repeat: no-repeat; 
+	background-position-x: -141px;
+	background-position-y: -3px;
+	padding: 3px 13px;
+}
+/*.frame{
+	width: 95%;
+	height: fit-content;
+}*/
+
